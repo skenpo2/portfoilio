@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-50 text-gray-800 font-sans">
+    <nav class="bg-white shadow-md">
+      <div class="container mx-auto flex justify-between items-center p-4">
+        <h1 class="text-xl font-bold text-indigo-600">My Portfolio</h1>
+        <div class="flex space-x-8">
+          <ul class="space-x-6 hidden md:flex">
+            <li>
+              <a href="#about" class="hover:text-indigo-600 text-sm">About</a>
+            </li>
+            <li>
+              <a href="#project" class="hover:text-indigo-600 text-sm"
+                >Project</a
+              >
+            </li>
+            <li>
+              <a href="#contact" class="hover:text-indigo-600 text-sm"
+                >Contacts</a
+              >
+            </li>
+          </ul>
+
+          <button
+            class="bg-indigo-600 border-none px-2 py-1 text-white text-sm font-bold rounded-sm cursor-pointer"
+          >
+            Login
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="text-center py-16 bg-[#edf2ef]">
+      <h2 class="text-4xl font-bold mb-4">Hi, I'm Micheal</h2>
+      <p class="text-lg mb-6">
+        A passionate Software Engineer, i create scalable web apps
+      </p>
+      <a href="#project" class="bg-indigo-600 text-white px-6 py-2 rounded-full"
+        >View My Works</a
+      >
+    </section>
+
+    <section id="about" class="container mx-auto py-16 px-4">
+      <h3 class="text-2xl font-bold mb-6 text-center">About Me</h3>
+      <p class="max-w-2xl mx-auto text-center text-gray-600">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure inventore
+        laboriosam, possimus ipsam dolores sunt, culpa veniam sed incidunt
+        minima corporis autem iusto repudiandae modi cumque, voluptatibus ea
+        saepe assumenda.
+      </p>
+    </section>
+
+    <section id="project" class="bg-gray-100 py-16 px-4">
+      <h3 class="text-2xl font-bold text-center mb-10">Projects</h3>
+
+      <div class="flex justify-center gap-6 flex-col md:flex-row">
+        <!-- card 1 -->
+
+        <div class="p-4 bg-white rounded-lg shadow hover:shadow-lg transition">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5hV9xdAJCjyEOwvT_8rwaYS8GLA--4VcmQnzk0Pm0FURAukTbcVbYW-Wu_JXPkWdjZPI&usqp=CAU"
+            alt=""
+            class="mb-4 rounded-md w-[100%]"
+          />
+          <h4 class="font-semibold mb-2">E-commerce</h4>
+          <p class="text-sm text-gray-600 mb-3">A shopping mall Project</p>
+          <a
+            href="#"
+            class="text-sm text-indigo-600 font-medium hover:underline"
+          >
+            View Project
+          </a>
+        </div>
+
+        <!-- card 2 -->
+
+        <div class="p-4 bg-white rounded-lg shadow hover:shadow-lg transition">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTXPpWucBgEaCDQabiwAj9cGSbFD3v5PBQnHMtFfE-ErkOMUUq44scjv9Lwha0-pFWUjQ&usqp=CAU"
+            alt=""
+            class="mb-4 rounded-md w-[100%]"
+          />
+          <h4 class="font-semibold mb-2">Todo App</h4>
+          <p class="text-sm text-gray-600 mb-3">A shopping mall Project</p>
+          <a
+            href="#"
+            class="text-sm text-indigo-600 font-medium hover:underline"
+          >
+            View Project
+          </a>
+        </div>
+
+        <!-- card 3 -->
+
+        <div class="p-4 bg-white rounded-lg shadow hover:shadow-lg transition">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPILO0imoaoP_ODXkuViecSrrfhjlMdu2QEhPZ4AYXTPoTc7sFZw9xF4RcxyXftQ1Zh5E&usqp=CAU"
+            alt=""
+            class="mb-4 rounded-md w-[100%]"
+          />
+          <h4 class="font-semibold mb-2">API Development</h4>
+          <p class="text-sm text-gray-600 mb-3">A shopping mall Project</p>
+          <a
+            href="#"
+            class="text-sm text-indigo-600 font-medium hover:underline"
+          >
+            View Project
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section  -->
+
+    <!-- Contact Section -->
+
+    <footer class="bg-gray-800 text-gray-300 text-center py-4">
+      <p>&copy; 2025 Micheal Built with Tailwindcss</p>
+    </footer>
+  </body>
+</html>
